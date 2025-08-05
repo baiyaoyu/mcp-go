@@ -10,10 +10,10 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/mark3labs/mcp-go/client"
-	"github.com/mark3labs/mcp-go/client/transport"
-	"github.com/mark3labs/mcp-go/mcp"
-	"github.com/mark3labs/mcp-go/server"
+	"github.com/baiyaoyu/mcp-go/client"
+	"github.com/baiyaoyu/mcp-go/client/transport"
+	"github.com/baiyaoyu/mcp-go/mcp"
+	"github.com/baiyaoyu/mcp-go/server"
 )
 
 // Server encapsulates an MCP server and manages resources like pipes and context.

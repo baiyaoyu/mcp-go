@@ -6,9 +6,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/mark3labs/mcp-go/mcp"
-	"github.com/mark3labs/mcp-go/mcptest"
-	"github.com/mark3labs/mcp-go/server"
+	"github.com/baiyaoyu/mcp-go/mcp"
+	"github.com/baiyaoyu/mcp-go/mcptest"
+	"github.com/baiyaoyu/mcp-go/server"
 )
 
 func TestServerWithTool(t *testing.T) {

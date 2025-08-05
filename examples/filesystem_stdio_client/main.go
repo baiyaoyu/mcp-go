@@ -7,8 +7,8 @@ import (
 	"log"
 	"time"
 
-	"github.com/mark3labs/mcp-go/client"
-	"github.com/mark3labs/mcp-go/mcp"
+	"github.com/baiyaoyu/mcp-go/client"
+	"github.com/baiyaoyu/mcp-go/mcp"
 )
 
 func main() {
