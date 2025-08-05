@@ -208,6 +208,7 @@ func (c *Stdio) Close() error {
 	}
 
 	if c.cmd != nil {
+		c.cmd.Process.Kill()
 		return c.cmd.Wait()
 	}
 
